@@ -1,57 +1,55 @@
 # antislop-skills
 
-Koleksi 15 skill AI agent untuk mengurangkan gaya penulisan dan kod yang berbunyi "AI slop". Semua skill asal dikekalkan dalam folder masing-masing di bawah `skills/`.
+Part 1 of the combined AI skills collection: **15 skills** for reducing generic "AI slop" in writing, code, copy, UI, and accessibility work. Each skill is preserved in its own folder under `skills/`.
 
-## Kandungan
+## Included skills
 
-### Daripada `miqdadbadjuber/anti-slop` (7 skill)
+### Core anti-slop toolkit (7 skills)
 
-| Skill | Fungsi |
+| Skill | What it does |
 |---|---|
-| `antislop` | Peraturan teras untuk UI, laman web, teks dan komen kod |
-| `antislop-code` | Kebersihan komen kod tanpa mengubah kod |
-| `antislop-copywriting` | Penulisan headline, nada, CTA dan corak anti-AI |
-| `antislop-human` | Kontras, papan kekunci, fokus dan kebolehcapaian |
-| `antislop-layoutmobile` | Susun atur responsif dari telefon ke desktop |
-| `antislop-pixel` | Hasilkan semula UI 1:1 atau spesifikasi design system daripada tangkapan skrin |
-| `antislop-ui` | Warna, susun atur, komponen, gerakan dan prestasi halaman |
+| `antislop` | Core rules for UI, web pages, user-facing copy, and code comments |
+| `antislop-code` | Code comment hygiene that removes generic AI-style comments without changing code |
+| `antislop-copywriting` | Copy and text guidance for headlines, tone, CTAs, and anti-AI writing patterns |
+| `antislop-human` | Contrast, keyboard, focus, states, and accessibility guidance with a contrast checker |
+| `antislop-layoutmobile` | Responsive layout guidance for grids, overflow, and tap targets across screen sizes |
+| `antislop-pixel` | Reproduces a UI 1:1 from screenshots, live links, or recordings, or extracts a measured design system |
+| `antislop-ui` | Color, layout, components, motion, and page performance guidance |
 
-### Daripada sumber `npx skills add` (8 skill)
+### Additional anti-slop skills (8 skills)
 
-| Skill | Sumber | Fungsi |
-|---|---|---|
-| `anti-ai-slop-writing` | `jalaalrd/anti-ai-slop-writing` | Penulisan manusiawi, senarai perkataan terlarang dan disiplin struktur |
-| `humanize` | `aashaexo/soundshuman` | Kesan 41 corak AI dalam prosa dan dokumentasi repo |
-| `humanizer` | `aboudjem/humanizer-skill` | Kesan 55 corak AI dan tulis semula dalam lima profil suara |
-| `humanizer-blader` | `blader/humanizer` | Tulis semula teks AI mengikut suara penulis asal |
-| `no-ai-slop` | `petergyang/no-ai-slop` | Edit draf supaya lebih tajam dan manusiawi |
-| `slopbeth` | `ehmo/slopkit` | Penulisan padat tanpa corak mesin, dengan penanda aras |
-| `stop-slop` | `hardikpandya/stop-slop` | Buang corak penulisan AI yang mudah diramal |
-| `unslop` | `cursor/plugins` | Buang tanda AI daripada sebarang teks |
+| Skill | What it does |
+|---|---|
+| `anti-ai-slop-writing` | Human-sounding writing with banned vocabulary, structural variety, punctuation discipline, and voice calibration |
+| `humanize` | Detects 41 AI writing patterns in prose and repository documentation |
+| `humanizer` | Detects 55 AI writing patterns and rewrites text in five voice profiles |
+| `humanizer-blader` | Rewrites AI-sounding text to match the writer's voice without changing meaning |
+| `no-ai-slop` | Edits drafts to be clearer, sharper, and more human while preserving personal voice |
+| `slopbeth` | Removes AI writing tells while keeping meaning, voice, and density, with benchmarks |
+| `stop-slop` | Removes predictable AI writing patterns from prose |
+| `unslop` | Cuts AI tells from any writing |
 
-Nota: `blader/humanizer` pada asalnya berdaftar sebagai `humanizer`, tetapi dinamakan `humanizer-blader` kerana bertembung nama dengan skill daripada `aboudjem/humanizer-skill`.
+Note: two writing skills share a similar name in the wider ecosystem, so one is stored as `humanizer-blader` to keep both available without a naming collision.
 
-## Pasang
+## Install
+
+Install the whole collection:
 
 ```bash
 npx skills add Izzul03/antislop-skills
 ```
 
-Untuk memasang satu skill sahaja:
+Install one skill:
 
 ```bash
 npx skills add Izzul03/antislop-skills --skill stop-slop
 ```
 
-Setiap skill juga boleh disalin terus ke folder skill agent anda, contohnya `.agents/skills/<nama-skill>/`.
+Every skill can also be copied directly into an agent's skills folder, for example `.agents/skills/<skill-name>/`.
 
-## Sumber yang gagal dimuat turun
+## Notes
 
-Dua sumber berikut tidak dapat dimasukkan kerana isu di pihak repositori asal:
-
-- `stephenturner/skills --skill deslop`: repositori tidak ditemui (HTTP 404).
-- `elithrar/dotfiles --skill anti-slop`: repositori wujud, tetapi tiada skill bernama `anti-slop`.
-
-## Lesen dan atribusi
-
-Setiap skill adalah hak cipta penulis asalnya. Fail `LICENSE` yang disertakan oleh sumber asal dikekalkan di dalam folder skill berkenaan. Lihat [ATTRIBUTION.md](ATTRIBUTION.md) untuk senarai penuh sumber dan status lesen.
+- Keep folder names unchanged when copying manually so references, scripts, and assets resolve correctly.
+- Skills are self-contained, with original license files preserved inside their folders where provided.
+- See [ATTRIBUTION.md](ATTRIBUTION.md) for license status by skill.
+- Two additional sources were unavailable when the collection was assembled (one repository returned HTTP 404 and another had no matching skill at the time) and are therefore not included.
